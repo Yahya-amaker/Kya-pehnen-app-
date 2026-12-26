@@ -6,14 +6,12 @@ Kya Pehnen? helps users choose outfits and explore different fashion styles.
 
 Features
 
-Outfit suggestions
+   Outfit suggestions
 
-Fashion inspiration
+   Fashion inspiration
 
-Clothing categories
+   Clothing categories
 
-Personal styling experience
+   Personal styling experience
 
-Live Demo
-
-Open Kya Pehnen?
+[Open Kya Pehnen?](https://festive-style-curate-now.base44.app)
